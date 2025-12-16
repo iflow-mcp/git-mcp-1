@@ -1,8 +1,7 @@
 {
-  "name": "git-mcp",
+  "name": "@iflow-mcp/git-mcp",
   "version": "1.0.0",
   "description": "GitMCP is a tool that allows you to get the documentation for a given repository.",
-  "private": true,
   "type": "module",
   "scripts": {
     "build": "react-router build",
@@ -34,6 +33,9 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "bin": {
+    "git-mcp": "./bin/git-mcp-server.js"
+  },
   "packageManager": "pnpm@10.7.1+sha512.2d92c86b7928dc8284f53494fb4201f983da65f0fb4f0d40baafa5cf628fa31dae3e5968f12466f17df7e97310e30f343a648baea1b9b350685dafafffdf5808",
   "dependencies": {
     "@ai-sdk/anthropic": "^1.2.10",
